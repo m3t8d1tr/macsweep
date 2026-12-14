@@ -70,3 +70,7 @@ macsweep large "$HOME/Library/Application Support/Cursor" --min 500MB --select
 ## Разработка
 
 `make test` запускает тесты на временных папках. Правила очистки описаны в `Sources/SweepCore/Catalog.swift`, проверка путей — в `Sources/SweepCore/Safety.swift`.
+
+## Лицензия
+
+[MIT](LICENSE)

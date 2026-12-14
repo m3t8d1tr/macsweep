@@ -72,3 +72,7 @@ Add your own exclusions to `~/.config/macsweep/exclude`, one path per line:
 ## Development
 
 `make test` runs the tests in temporary folders. Cleaning rules live in `Sources/SweepCore/Catalog.swift`, path checks in `Sources/SweepCore/Safety.swift`.
+
+## License
+
+[MIT](LICENSE)
